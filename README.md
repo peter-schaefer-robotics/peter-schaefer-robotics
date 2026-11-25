@@ -1,0 +1,15 @@
+## Hi, I'm Peter
+
+Robotics engineer in Munich (M.Sc. Mechatronics and Robotics, TUM). Co-founder and former CTO of EASE, a startup for upper-body exoskeletons in logistics and production. I am interested in tactile sensing, active perception, and learning-based robot control in uncertain, contact-rich, and dynamic robotic scenarios. Previously I also worked on deep-learning-based intention recognition, wearable sensing platforms, robotic actuation, and dexterous robotic hands. More on [LinkedIn](https://www.linkedin.com/in/peter-schaefer-robotics).
+
+### Projects
+
+**[TouchRL](https://github.com/peter-schaefer-robotics/TouchRL)**: a minimal testbed for active tactile perception. A fingertip learns where to touch by reinforcement learning and which shape it feels by supervised learning.
+
+<a href="https://github.com/peter-schaefer-robotics/TouchRL"><img src="https://raw.githubusercontent.com/peter-schaefer-robotics/TouchRL/main/docs/figures/best_game.gif" width="480" alt="A trained agent searches the board and names the hidden shape"></a>
+
+- **[Careful Bot](https://github.com/peter-schaefer-robotics/careful-bot-finds-target)**: control barrier functions on a robot arm. A safety filter keeps the arm out of regions you draw while it reaches for a target. [Live demo](https://peter-schaefer-robotics.github.io/careful-bot-finds-target/)
+- **[Robot on a stick](https://github.com/peter-schaefer-robotics/robot_on_a_stick)**: model predictive control (MPC) of an inverted pendulum on a cart. Edit the Q and R weights in the cost function and watch the controller react. [Live demo](https://peter-schaefer-robotics.github.io/robot_on_a_stick/)
+- **[Fitting SAM in a box](https://github.com/peter-schaefer-robotics/fit-sam-in-box)**: click an object in a photo. SAM cuts it out, CLIP names it, and a superquadric is fitted to its 3D shape, all in the browser. [Live demo](https://peter-schaefer-robotics.github.io/fit-sam-in-box/)
+- **[Team cAIble](https://github.com/peter-schaefer-robotics/aic-cAIble-peter)**: our team's entry to Intrinsic's AI for Industry Challenge. A robot arm finds the right port and plugs in a cable in a ROS 2 and Gazebo simulation, with YOLO port detection and compliant insertion guided by the wrist force sensor.
+- **[Perceptron to World Models](https://github.com/peter-schaefer-robotics/ai-archs-overview)**: 69 AI model architectures in the order they arrived, from the 1943 McCulloch-Pitts neuron to 2026. [Live page](https://peter-schaefer-robotics.github.io/ai-archs-overview/)
