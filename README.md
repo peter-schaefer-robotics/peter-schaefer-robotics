@@ -1,6 +1,6 @@
 ## Hi, I'm Peter
 
-Robotics engineer in Munich (M.Sc. Mechatronics and Robotics, TUM). Co-founder and former CTO of EASE, a startup for upper-body exoskeletons in logistics and production. I am interested in tactile sensing, active perception, and learning-based robot control in uncertain, contact-rich, and dynamic robotic scenarios. Previously I also worked on deep-learning-based intention recognition, wearable sensing platforms, robotic actuation, and dexterous robotic hands. More on [LinkedIn](https://www.linkedin.com/in/peter-schaefer-robotics).
+Robotics and AI engineer in Munich (M.Sc. Mechatronics and Robotics, TUM). Co-founder and former CTO of EASE, a startup for upper-body exoskeletons in logistics and production. I am interested in tactile sensing, active perception, and learning-based robot control in uncertain, contact-rich, and dynamic robotic scenarios. Previously I also worked on deep-learning-based intention recognition, wearable sensing platforms, robotic actuation, and dexterous robotic hands. More on [LinkedIn](https://www.linkedin.com/in/peter-schaefer-robotics).
 
 ### Projects
 
