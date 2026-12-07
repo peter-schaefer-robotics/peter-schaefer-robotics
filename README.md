@@ -4,7 +4,7 @@ Robotics and AI engineer in Munich (M.Sc. Mechatronics and Robotics, TUM). Co-fo
 
 ### Projects
 
-**[Team brickd](https://github.com/peter-schaefer-robotics/brickd)** 🏆 *Winner of the Intel Physical AI Challenge 2026 in Zurich*: a robot cell that inspects every part before it places it. An SO-101 arm takes spoken orders, grasps Duplo bricks with a vision-language-action model trained in simulation only, checks each brick from up to 18 angles for defects and sorts it by the verdict. Every model runs locally on one Intel Core Ultra laptop, each on the chip that suits it (CPU, Arc iGPU, NPU). [Pitch deck](https://peter-schaefer-robotics.github.io/brickd/)
+**[Team brickd](https://github.com/peter-schaefer-robotics/brickd)** 🏆 *Winner of the Intel Physical AI Challenge 2026 in Zurich*: a robot cell that inspects every part before it places it. An SO-101 arm takes spoken orders, grasps Duplo bricks with a vision-language-action model trained in simulation only, checks each brick from up to 18 angles for defects and sorts it by the verdict. Every model runs locally on one Intel Core Ultra laptop, each on the chip that suits it (CPU, Arc iGPU, NPU). [Pitch deck](https://peter-schaefer-robotics.github.io/brickd/) · [Models on Hugging Face](https://huggingface.co/collections/peter-schaefer-robotics/team-brickd-intel-physical-ai-challenge-2026-6b1732a8521c428e95dc4e65)
 
 <a href="https://github.com/peter-schaefer-robotics/brickd"><img src="https://raw.githubusercontent.com/peter-schaefer-robotics/brickd/main/assets/demo.gif" width="480" alt="The SO-101 arm grasps a Duplo brick and turns it in front of the inspection camera"></a>
 
