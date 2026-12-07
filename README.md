@@ -4,6 +4,10 @@ Robotics engineer in Munich (M.Sc. Mechatronics and Robotics, TUM). Co-founder a
 
 ### Projects
 
+**[brickd](https://github.com/peter-schaefer-robotics/brickd)** 🏆 *Winner of the Intel Physical AI Challenge 2026 in Zurich*: a robot cell that inspects every part before it places it. An SO-101 arm takes spoken orders, grasps Duplo bricks with a vision-language-action model trained in simulation only, checks each brick from up to 18 angles for defects and sorts it by the verdict. Every model runs locally on one Intel Core Ultra laptop, each on the chip that suits it (CPU, Arc iGPU, NPU). [Pitch deck](https://peter-schaefer-robotics.github.io/brickd/)
+
+<a href="https://github.com/peter-schaefer-robotics/brickd"><img src="https://raw.githubusercontent.com/peter-schaefer-robotics/brickd/main/assets/demo.gif" width="480" alt="The SO-101 arm grasps a Duplo brick and turns it in front of the inspection camera"></a>
+
 **[TouchRL](https://github.com/peter-schaefer-robotics/TouchRL)**: a minimal testbed for active tactile perception. A fingertip learns where to touch by reinforcement learning and which shape it feels by supervised learning.
 
 <a href="https://github.com/peter-schaefer-robotics/TouchRL"><img src="https://raw.githubusercontent.com/peter-schaefer-robotics/TouchRL/main/docs/figures/best_game.gif" width="480" alt="A trained agent searches the board and names the hidden shape"></a>
