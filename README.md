@@ -12,8 +12,8 @@ Robotics and AI engineer in Munich (M.Sc. Mechatronics and Robotics, TUM). Co-fo
 
 <a href="https://github.com/peter-schaefer-robotics/TouchRL"><img src="https://raw.githubusercontent.com/peter-schaefer-robotics/TouchRL/main/docs/figures/best_game.gif" width="480" alt="A trained agent searches the board and names the hidden shape"></a>
 
-- **[Team cAIble](https://github.com/peter-schaefer-robotics/aic-cAIble-peter)**: our team's entry to Intrinsic's AI for Industry Challenge. A robot arm finds the right port and plugs in a cable in a ROS 2 and Gazebo simulation, with YOLO port detection and compliant insertion guided by the wrist force sensor.
-- **[Perceptron to World Models](https://github.com/peter-schaefer-robotics/ai-archs-overview)**: 69 AI model architectures in the order they arrived, from the 1943 McCulloch-Pitts neuron to 2026. [Live page](https://peter-schaefer-robotics.github.io/ai-archs-overview/)
+**[Team cAIble](https://github.com/peter-schaefer-robotics/aic-cAIble-peter)**: our team's entry to Intrinsic's AI for Industry Challenge. A robot arm finds the right port and plugs in a cable in a ROS 2 and Gazebo simulation, with YOLO port detection and compliant insertion guided by the wrist force sensor.
+**[Perceptron to World Models](https://github.com/peter-schaefer-robotics/ai-archs-overview)**: 69 AI model architectures in the order they arrived, from the 1943 McCulloch-Pitts neuron to 2026. [Live page](https://peter-schaefer-robotics.github.io/ai-archs-overview/)
 
 #### Playgrounds
 
